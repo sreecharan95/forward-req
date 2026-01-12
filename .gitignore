@@ -1,0 +1,21 @@
+/node_modules/
+
+# Logs
+*.log
+
+# Environment variables file
+.env
+
+# Build output
+/dist
+/build
+
+# npm package lock file (if you want to ignore it)
+# package-lock.json
+
+# IDE config files (optional, for example, VS Code)
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
