@@ -1,4 +1,4 @@
-# AI Server
+# Fastify Server
 
 # Idea
 
